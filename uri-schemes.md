@@ -18,6 +18,7 @@ If you as an app developer know to look for these domain-specific URI's, you cou
 | [Aqua](https://aqua.net/) |  |  |
 | [Bey Wallet](https://github.com/Bey-Wallet/BeyWallet) | [bey-wallet](https://github.com/Bey-Wallet/BeyWallet/blob/main/app.json#L8) | [bey-wallet](https://github.com/Bey-Wallet/BeyWallet/blob/main/app.json#L8) |
 | [Bipa](https://bipa.app/) |  |  |
+| [BitBanana](https://bitbanana.app) | [lightning:](https://github.com/michaelWuensch/BitBanana/blob/2326d3ec4bc9651dd853f6ad69f9c47ae15fd8ca/app/src/main/AndroidManifest.xml#L99) |  |
 | [Bitkit](https://bitkit.to/) | [bitkit:lightning:](https://github.com/synonymdev/bitkit-android/blob/38018018248c8100e6ad204cc62d5b844ad67723/app/src/main/AndroidManifest.xml#L94) | [bitkit](https://github.com/synonymdev/bitkit-ios/blob/11ac9870b989be4f9380a2c8ff92d235fb76ed2a/Bitkit/Info.plist#L13) |
 | [Bitnob](https://bitnob.com/) |  |  |
 | [Blink](https://www.blink.sv/) | [blink:lightning:](https://github.com/blinkbitcoin/blink-mobile/blob/7c198065471dca9e94209e4145a081933455adca/android/app/src/main/AndroidManifest.xml#L62) | [blink](https://github.com/blinkbitcoin/blink-mobile/blob/7c198065471dca9e94209e4145a081933455adca/ios/GaloyApp/Info.plist#L43) |
